@@ -1,10 +1,27 @@
 # Perfect TEA — FFXIV TEA Phase 4 Simulator (Perfect Alexander)
 
-**▶ Play free in your browser on itch.io:** **[https://naminar.itch.io/perfect-tea](https://naminar.itch.io/perfect-tea)**
+<p align="center">
+  <a href="https://naminar.itch.io/perfect-tea">
+    <img src="images/cover.png" alt="Perfect TEA — FFXIV Phase 4 (Perfect Alexander) HD-2D Raid Simulator" width="630" />
+  </a>
+</p>
+
+<p align="center">
+  <strong>▶ Play free in your browser on itch.io:</strong>
+  <a href="https://naminar.itch.io/perfect-tea"><strong>https://naminar.itch.io/perfect-tea</strong></a>
+</p>
 
 **Perfect TEA** is a free, browser-based retro HD-2D pixel-art practice sim for **Phase 4 (Perfect Alexander)** of **The Epic of Alexander (Ultimate)** in *Final Fantasy XIV* (FFXIV).
 
 Practice TEA P4 mechanics directly in your browser with keyboard & mouse or controller — no download or installation required.
+
+---
+
+## Screenshots
+
+| Final Word + Ordained + Optical Sight | Fate Calibration β |
+| --- | --- |
+| ![Perfect TEA FFXIV Phase 4 Simulator — Final Word and Optical Sight](images/screenshot-1.png) | ![Perfect TEA FFXIV Phase 4 Simulator — Fate Calibration Beta](images/screenshot-2.png) |
 
 ---
 
